@@ -1,0 +1,6 @@
+{
+  "name": "Lamine Yamal: Magia Camp Nou",
+  "description": "Zręcznościowa gra piłkarska dla młodych kibiców FC Barcelony i Lamine Yamala (#10) — dryblingi, zwody, klepki Tiki-Taka i podkręcone strzały w samo okienko.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
